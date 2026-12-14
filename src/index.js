@@ -1,9 +1,13 @@
+function add(a, b) {
+    return a + b
+}
+
 function main() {
-    console.log("Hello !");
+    add(1, 1)
 }
 
 if (require.main === module) {
     main();
 }
 
-module.exports = { main };
+module.exports = { add };
