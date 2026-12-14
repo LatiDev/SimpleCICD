@@ -1,5 +1,5 @@
 function main() {
-    console.log("Hello !");
+    console.log("Random Change !");
 }
 
 if (require.main === module) {
